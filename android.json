@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.0.0+9",
-  "latestBuild": 9,
-  "downloadUrl": "https://github.com/Javiers207/perfumera-updates/releases/download/v9/perfumera-v9.apk",
-  "sha256": "f7e90b6ca29e2c4a9779c5eba0592448ff4fcc6b1e78e05f80b8b09c1f041946",
+  "latestVersion": "1.0.0+10",
+  "latestBuild": 10,
+  "downloadUrl": "https://github.com/Javiers207/perfumera-updates/releases/download/v10/perfumera-v10.apk",
+  "sha256": "b298ba45189bfc2adb5501a48b693f4c9e2642cf208bbae412a3c146e2b06734",
   "required": false,
-  "message": "Nuevo tutorial y ahora eliges metodo de pago: monedas o tarjeta."
+  "message": "Tutorial nuevo con tus laminas y los colores de la app."
 }
