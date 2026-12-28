@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.0.0+10",
-  "latestBuild": 10,
-  "downloadUrl": "https://github.com/Javiers207/perfumera-updates/releases/download/v10/perfumera-v10.apk",
-  "sha256": "2b838d409028d8def1bcf34a0359aef0237a150e18723bf8e99b9b49b00540dd",
+  "latestVersion": "1.0.0+11",
+  "latestBuild": 11,
+  "downloadUrl": "https://github.com/Javiers207/perfumera-updates/releases/download/v11/perfumera-v11.apk",
+  "sha256": "b2b8cee40d6094ade2569e04425759834cb32b599b9c72a0f11842f37c25da63",
   "required": false,
-  "message": "Tutorial nuevo con tus laminas y los colores de la app."
+  "message": "Nuevo diseno lujoso y perfumes actualizados."
 }
