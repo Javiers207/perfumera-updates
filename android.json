@@ -1,8 +1,8 @@
 {
-    "latestBuild":  6,
-    "latestVersion":  "1.0.4",
-    "downloadUrl":  "https://github.com/Javiers207/perfumera-updates/releases/download/v6/app-release.apk",
-    "sha256":  "f52d2797fba0240e4591c1b1be40b0abcfb38db111b5b5272c2ce048bc03069d",
+    "latestBuild":  7,
+    "latestVersion":  "1.1.0",
+    "downloadUrl":  "https://github.com/Javiers207/perfumera-updates/releases/download/v7/app-release.apk",
+    "sha256":  "fc8840102d6dd8484ddf432d65d102b0479ec4cfdaf25d28b700a8fb9b4b89c9",
     "required":  false,
-    "message":  "Build 6 - updater arreglado"
+    "message":  "Nueva version: tutorial, ventas y mas"
 }
