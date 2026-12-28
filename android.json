@@ -1,8 +1,8 @@
 {
-    "latestBuild":  8,
-    "latestVersion":  "1.1.1",
-    "downloadUrl":  "https://github.com/Javiers207/perfumera-updates/releases/download/v8/app-release.apk",
-    "sha256":  "6f7da749151c7d82e6d7e872488d4a53a8039f5bef1cfb04941c538029560792",
-    "required":  false,
-    "message":  "Mejora: el tutorial ya no interrumpe el pago"
+  "latestVersion": "1.0.0+9",
+  "latestBuild": 9,
+  "downloadUrl": "https://github.com/Javiers207/perfumera-updates/releases/download/v9/perfumera-v9.apk",
+  "sha256": "f7e90b6ca29e2c4a9779c5eba0592448ff4fcc6b1e78e05f80b8b09c1f041946",
+  "required": false,
+  "message": "Nuevo tutorial y ahora eliges metodo de pago: monedas o tarjeta."
 }
