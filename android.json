@@ -1,8 +1,8 @@
-﻿{
-    "latestBuild":  2,
-    "latestVersion":  "1.0.0",
-    "downloadUrl":  "https://github.com/Javiers207/perfumera-updates/releases/download/v2/app-release.apk",
-    "sha256":  "3c263cb62ccaf17062cd2491867759dc9be02bf6cc3d4066c6758c35a4c2d993",
+{
+    "latestBuild":  3,
+    "latestVersion":  "1.0.1",
+    "downloadUrl":  "https://github.com/Javiers207/perfumera-updates/releases/download/v3/app-release.apk",
+    "sha256":  "a9a0430e4fe6b2d8eb423965d3b4d63e56d49d940fe99fb61d5896a1156fb4b5",
     "required":  false,
-    "message":  ""
+    "message":  "Nueva version 3 - prueba de actualizacion"
 }
