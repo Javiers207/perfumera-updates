@@ -1,8 +1,5 @@
 {
-  "latestVersion": "1.0.0+12",
-  "latestBuild": 12,
-  "downloadUrl": "https://github.com/Javiers207/perfumera-updates/releases/download/v12/perfumera-v12.apk",
-  "sha256": "c6f9efa47899c8cdcf712f8ec85b96f53c5f48701518c88a1aee5aab647515f1",
-  "required": false,
-  "message": "Diseno lujoso con imagenes y nombre AromaHub."
+  "latestBuild": 13,
+  "downloadUrl": "https://github.com/Javiers207/perfumera-updates/releases/download/v13/app-release-v13.apk",
+  "sha256": "3e0bfd6213a302a3c172065875c7706ecdaeabc75c3cc95434a7b42ac4d0d309"
 }
